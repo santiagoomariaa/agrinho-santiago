@@ -1,0 +1,24 @@
+function mostrarMensagem() {
+    alert(
+        'A sustentabilidade no agro é essencial para proteger o meio ambiente e garantir um futuro melhor!'
+    );
+}
+
+function enviarFormulario() {
+    alert(
+        'Mensagem enviada com sucesso! Obrigado pelo contato.'
+    );
+}
+
+window.addEventListener('scroll', function() {
+
+    const header = document.querySelector('header');
+
+    if(window.scrollY > 50) {
+        header.style.background = '#145214';
+    }
+    else {
+        header.style.background = '#1f7a1f';
+    }
+
+});
