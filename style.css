@@ -1,0 +1,75 @@
+* {
+}
+
+.contato h2 {
+    font-size: 38px;
+    margin-bottom: 30px;
+    color: #1f7a1f;
+}
+
+form {
+    max-width: 600px;
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+input,
+textarea {
+    padding: 15px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+textarea {
+    height: 150px;
+    resize: none;
+}
+
+form button {
+    padding: 15px;
+    border: none;
+    background-color: #1f7a1f;
+    color: white;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #145214;
+}
+
+footer {
+    background-color: #145214;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 16px;
+}
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .banner-texto h2 {
+        font-size: 38px;
+    }
+
+    .banner-texto p {
+        font-size: 18px;
+    }
+
+}
